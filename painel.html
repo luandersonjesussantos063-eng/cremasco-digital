@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#222b1d">
+  <title>Painel comercial | Cremasco Digital</title>
+  <link rel="icon" href="assets/cremasco.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <script defer src="briefing.js"></script>
+  <script defer src="painel.js"></script>
+</head>
+<body class="board-page">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="subheader">
+    <div class="container subheader-inner">
+      <a class="brand" href="index.html"><img src="assets/cremasco.svg" width="42" height="42" alt=""><span class="wordmark">CREMASCO<small>PROJETOS &amp; CONSTRUÇÕES</small></span></a>
+      <a class="text-link" href="index.html">Voltar ao site <span class="arrow-ne" aria-hidden="true"></span></a>
+    </div>
+  </header>
+  <main class="container board-main" id="conteudo">
+    <div class="board-heading">
+      <div>
+        <p class="eyebrow"><span></span> Cremasco Digital · Demonstração</p>
+        <h1>Painel comercial.</h1>
+        <p>Acompanhe interessados, propostas, negociações e visitas. Os registros de teste ficam neste navegador.</p>
+      </div>
+      <a class="button button-dark" href="simulador.html">Simular um novo pedido <span class="arrow-ne" aria-hidden="true"></span></a>
+    </div>
+    <div class="metrics" id="metrics" aria-label="Indicadores comerciais"></div>
+    <div class="board-tools">
+      <h2>Jornada comercial</h2>
+      <div class="board-filters">
+        <label><span class="sr-only">Buscar pedidos</span><input id="board-search" type="search" placeholder="Buscar pedidos"></label>
+        <label><span class="sr-only">Filtrar pela origem</span><select id="board-source"><option value="">Todas as origens</option></select></label>
+      </div>
+    </div>
+    <p id="board-status" class="sr-only" role="status"></p>
+    <div class="pipeline" id="pipeline" aria-label="Pedidos por etapa" tabindex="0"></div>
+  </main>
+  <dialog class="lead-dialog" id="lead-dialog" aria-labelledby="lead-title">
+    <form id="lead-form">
+      <div class="lead-dialog-top">
+        <div><p class="eyebrow" id="lead-tag"></p><h2 id="lead-title"></h2></div>
+        <button type="button" class="icon-button" id="lead-close" aria-label="Fechar pedido" autofocus>×</button>
+      </div>
+      <dl id="lead-details" class="estimate-summary"></dl>
+      <div class="wizard-fields">
+        <label>Etapa comercial<select id="lead-stage" name="status" required></select></label>
+        <label>Data da visita técnica<input name="visita" type="date"></label>
+        <label>Próxima ação ou anotação<textarea name="anotacao" rows="2" maxlength="1000" placeholder="Ex. Confirmar horário da visita."></textarea></label>
+      </div>
+      <div class="wizard-buttons">
+        <button class="button button-dark" type="submit">Salvar alterações</button>
+        <a class="button button-plain" id="lead-whatsapp" href="https://wa.me/" target="_blank" rel="noopener noreferrer" hidden>Abrir conversa no WhatsApp <span class="arrow-ne" aria-hidden="true"></span></a>
+      </div>
+      <p id="lead-feedback" class="wizard-status" role="status"></p>
+    </form>
+  </dialog>
+</body>
+</html>
